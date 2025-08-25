@@ -1,0 +1,14 @@
+.project
+.metadata
+*redcar*
+*geany*
+*error_log*
+.DS_Store
+*.sublime-*
+node_modules
+
+includes/bots/*
+!includes/bots/void
+
+includes/plugins/*
+!includes/plugins/void
