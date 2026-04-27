@@ -12,3 +12,4 @@ includes/bots/*
 
 includes/plugins/*
 !includes/plugins/void
+.env
